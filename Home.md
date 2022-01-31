@@ -1,4 +1,3 @@
-==========================
 Lab 3: Part 1
 ==========================
 I've always had an interest in teaching so finding a project that can help people learn to code is very interesting to me. As I mentioned before The Battle for Wesnoth is interesting as it seems to be able to help with that. The issue with Wesnoth though is that it is so large and has no much history behind it that it's a bit hard to break into. It is also based in C++ which I am a bit rusty with.
