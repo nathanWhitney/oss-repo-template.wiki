@@ -1,4 +1,4 @@
- 03/04/2022
+ 03/07/2022
 
 This week I followed up on my plan to create the background work by working on the ReadME, Code of Conduct and further work on the project proposal.
 
